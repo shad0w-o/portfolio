@@ -1,6 +1,15 @@
 export const projects = [
   {
     id: 1,
+    title: "crawlQ",
+    description: "CrawlQ follows links, indexes what it finds, and answers your questions from those pages, with citations.",
+    tags: ["Go", "Node.js", "Express", "React", "Postgres + pgvector"],
+    github: "https://github.com/shad0w-o/crawlQ.git",
+    live: "https://crawlq.pages.dev",
+    image: "./crawlQ.png",
+  },
+  {
+    id: 2,
     title: "depGraph",
     description: "npm dependency graph visualizer. search a package or upload package-lock.json to explore the tree, inspect score and catch known vulnerabilities via osv.dev",
     tags: [ "Node.js", "Express", "MongoDB", "React", "XYFlow"],
@@ -9,7 +18,7 @@ export const projects = [
     image: "./depGraph.png",
   },
   {
-    id: 2,
+    id: 3,
     title: "waveRoute",
     description: "interactive 2d world map plotting 5,500+ live radio stations as points, built with maplibre. click a station to stream it, or filter the map by genre",
     tags: ["MapLibre", "Express", "React"],

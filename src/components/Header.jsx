@@ -5,7 +5,7 @@ import { MdDescription, MdFileDownload } from "react-icons/md";
 
 // Bump this every time you replace /public/resume.pdf so browsers and
 // CDNs are forced to fetch the new file instead of serving a cached copy.
-const RESUME_VERSION = "2026-08-18";
+const RESUME_VERSION = "02";
 const RESUME_URL = `/resume.pdf?v=${RESUME_VERSION}`;
 
 const socials = [
@@ -28,12 +28,13 @@ export default function Header() {
 
       <div className={styles.summaryRow}>
         <p className={styles.summary}>
-          Hi, i'm a cse student interested in backend engineering. i also enjoy full stack development. next, i want to explore inference engineering.
+          Hi, i'm a cse student who mostly works on the backend, and i like doing full stack too. next, i want to
+          learn how ai models are run and served to real users at scale (the serving/platform side of inference engineering).
           <br /><br />
-          outside of academics, i spend most of my time writing code, watching anime, following MMA and e-sports, or listening
-          to music. recently, i've been getting into ctf challenges.
+          most days i'm building something on the side or breaking my setup and fixing it again.
+          the rest of my time goes to anime, MMA, e-sports and listening to music.
           <br /><br />
-          oh! almost forgot, i use arch btw ;)
+          i use arch btw ;)
         </p>
       </div>
 
@@ -50,7 +51,7 @@ export default function Header() {
         </div>
         <div className={styles.fact}>
           <span className={styles.factKey}>BUILDING</span>
-          <span className={styles.factVal}>checkpoint — a toy api implementing idempotency keys using Go</span>
+          <span className={styles.factVal}>checkpoint — a webhook inbox with dedupe, retries and replay</span>
         </div>
       </div>
 
