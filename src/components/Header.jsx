@@ -1,4 +1,5 @@
 import Contours from "./Contours";
+import Music from "./Music";
 import Portrait from "./Portrait";
 
 export default function Header() {
@@ -36,6 +37,7 @@ export default function Header() {
         <dt>Building</dt>
         <dd>checkpoint — a webhook inbox with dedupe, retries and replay</dd>
       </dl>
+      <Music />
     </header>
   );
 }

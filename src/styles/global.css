@@ -37,6 +37,30 @@ h1 { width: 100%; font: 400 clamp(2.375rem, 11vw, 3.625rem)/1.08 "Instrument Ser
 .contact { display: flex; flex-wrap: wrap; align-items: center; gap: 0 clamp(10px, 3vw, 16px); }
 .resume { display: inline-flex; align-items: center; }
 .resume [download] { display: grid; place-items: center; width: 30px; height: 36px; }
+.listening { margin-top: 36px; }
+@media (min-width: 856px) {
+  .listening { display: flex; align-items: center; gap: 24px; }
+  /* Musical staff from Cameron’s World, section 20, graphic 5. */
+  .listening::before {
+    content: "";
+    flex: 0 0 262px;
+    aspect-ratio: 319 / 58;
+    background: url("/music-staff.png") center / contain no-repeat;
+  }
+}
+.music {
+  display: flex;
+  overflow-wrap: anywhere;
+  align-items: center;
+  gap: 14px;
+  width: fit-content;
+  text-decoration: none;
+}
+.music img { width: clamp(64px, var(--cover-size, 64px), 96px); aspect-ratio: 1; object-fit: cover; flex: none; }
+.music img:not([src]) { display: none; }
+.music small { display: flex; align-items: center; gap: 7px; color: var(--accent); font-size: .8rem; }
+.track { display: flex; flex-direction: column; gap: 6px; }
+.music .artist { color: #aaa5a0; }
 .inline-contours { display: none; }
 @media (max-width: 855px) {
   header, footer { position: relative; isolation: isolate; }
@@ -61,7 +85,7 @@ h1 { width: 100%; font: 400 clamp(2.375rem, 11vw, 3.625rem)/1.08 "Instrument Ser
   .portrait { grid-row: 1 / 3; }
   h1 { align-self: end; }
   .handle { align-self: start; margin-top: 6px; }
-  .intro, .contact, .facts { grid-column: 1 / -1; }
+  .intro, .contact, .facts, .listening { grid-column: 1 / -1; }
   .intro { grid-row: 3; margin-top: 24px; }
   .intro p:last-child { margin-bottom: 16px; }
   .contact { gap: 8px clamp(14px, 6vw, 32px); font-size: clamp(.8rem, 3.8vw, .9rem); }
