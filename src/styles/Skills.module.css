@@ -1,102 +1,12 @@
-.skills {
-  display: flex;
-  flex-direction: column;
-  gap: 0;
-}
-
-.groups {
-  display: flex;
-  flex-direction: column;
-}
-
-.group,
-.splgroup {
+.groups { margin: 0; }
+.groups > div {
   display: grid;
-  grid-template-columns: 100px 1fr;
-  gap: 24px;
-  padding: 20px 0;
-  align-items: center;
+  grid-template-columns: 12rem 1fr;
+  gap: 4px 20px;
+  padding-block: 12px;
 }
-
-.splgroup {
-  padding-bottom: 0;
-}
-
-.groupLabel {
-  font-size: 12px;
-  font-weight: 600;
-  color: var(--text-secondary);
-  letter-spacing: 0.1em;
-  text-transform: uppercase;
-}
-
-.chips {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 14px;
-}
-
-.chip {
-  font-size: 12px;
-  color: var(--text-secondary);
-  border: 1px solid var(--border-mid);
-  padding: 3px 10px;
-  letter-spacing: 0.02em;
-  transition: border-color 0.15s, color 0.15s, background 0.15s;
-  cursor: default;
-}
-
-.chip:hover {
-  border-color: var(--accent);
-  color: var(--accent);
-  background: var(--accent-dim);
-}
-
-.title {
-  font-size: 12px;
-  color: var(--text-secondary);
-  font-weight: 600;
-  letter-spacing: 0.08em;
-  margin-bottom: 20px;
-}
-
-@media (max-width: 560px) {
-
-  .group,
-  .splgroup {
-    grid-template-columns: 1fr;
-    gap: 10px;
-    padding: 14px 0;
-  }
-
-  .splgroup {
-    padding-bottom: 8px;
-  }
-
-  .groupLabel {
-    font-size: 11px;
-    letter-spacing: 0.12em;
-  }
-
-  .chips {
-    gap: 8px;
-  }
-
-  .chip {
-    font-size: 11px;
-    padding: 4px 8px;
-  }
-
-  .title {
-    margin-bottom: 12px;
-  }
-}
-
-.bracket {
-  margin: 0 2px;
-  color: var(--accent);
-}
-
-.label {
-  margin: 0 4px;
+.groups > div:last-child { padding-bottom: 0; }
+.groups dd { margin: 0; color: #bab5ac; }
+@media (max-width: 610px) {
+  .groups > div { grid-template-columns: 1fr; }
 }
